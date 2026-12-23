@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-M5ozZ+5RLxePCeCztm6wWSumqSpqf1YU7Q3/frnsqU8='; script-src 'sha256-o9c5b60fn2SQRgFsfpvXyZk9c6jCbs1N/4t6PrNqPqY='; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Приглашение в Daily Duel</title>
+<meta name="description" content="Друг приглашает тебя в Daily Duel: короткие игры для ума, ежедневное испытание и дуэли.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daily Duel">
+<meta property="og:title" content="Приглашение в Daily Duel">
+<meta property="og:description" content="Друг приглашает тебя в Daily Duel: короткие игры для ума, ежедневное испытание и дуэли.">
+<meta property="og:url" content="https://ahmetberktas.github.io/mobilstudio-legal/daily-duel/ru/invite/">
+<meta property="og:image" content="https://ahmetberktas.github.io/mobilstudio-legal/daily-duel/assets/icon.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="ru">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../assets/icon.png">
+<style>*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:linear-gradient(#fff,#f4f5fa 40%,#eef0f7);color:#171a2b;
+font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic","Noto Sans Devanagari",sans-serif}
+main{max-width:440px;margin:0 auto;padding:28px 20px 40px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;margin-bottom:22px}
+.brand img{width:40px;height:40px;border-radius:11px;box-shadow:0 4px 12px rgba(239,47,72,.25)}
+.card{background:#fff;border:1px solid #e7e9f1;border-radius:22px;padding:24px 20px;box-shadow:0 10px 30px rgba(23,26,43,.07)}
+h1{font-size:24px;line-height:1.2;margin:0 0 10px}
+p{margin:0 0 14px;color:#6b7088}
+.code{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f4f5fa;border-radius:14px;padding:12px 14px;margin:18px 0}
+.code small{display:block;color:#8a8fa8;font-size:13px}
+.code b{display:block;font-size:28px;letter-spacing:4px;direction:ltr;font-variant-numeric:tabular-nums}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:15px 18px;font:inherit;font-weight:700;text-align:center;text-decoration:none;cursor:pointer}
+.primary{background:linear-gradient(#ff4757,#ef2f48);color:#fff;box-shadow:0 6px 16px rgba(239,47,72,.3)}
+.light{width:auto;padding:9px 12px;background:#fff;color:#171a2b;border:1px solid #e7e9f1;font-size:14px;white-space:nowrap}
+h2{font-size:17px;margin:26px 0 8px}
+.stores{display:flex;gap:10px;margin-top:12px}
+.stores a{flex:1;background:#171a2b;color:#fff}
+footer{margin-top:28px;font-size:13px;color:#8a8fa8;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+footer a{color:#3355ff}
+select{font:inherit;font-size:13px;color:#171a2b;background:#fff;border:1px solid #e7e9f1;border-radius:10px;padding:5px 8px}
+[hidden]{display:none!important}</style>
+</head>
+<body>
+<main>
+<div class="brand"><img src="../../assets/icon.png" alt="">Daily Duel</div>
+<div class="card">
+<div id="invite" hidden>
+<section data-kind="duel" hidden>
+<h1>Друг вызывает тебя на дуэль</h1>
+<p>Сыграй ту же игру, что и твой друг, и узнайте, кто лучше. Приглашение действует недолго, не откладывай.</p>
+</section>
+<section data-kind="live" hidden>
+<h1>Друг зовёт тебя на живую дуэль</h1>
+<p>Вы играете одну и ту же игру одновременно. Комната открыта недолго, заходи сейчас.</p>
+</section>
+<section data-kind="friend" hidden>
+<h1>Друг хочет добавить тебя</h1>
+<p>Став друзьями, вы видите результаты друг друга и можете вызывать друг друга на дуэли.</p>
+</section>
+<div class="code"><div><small>Код</small><b id="code"></b></div><button type="button" class="btn light" id="copy" data-done="Скопировано">Скопировать код</button></div>
+<a class="btn primary" id="open" href="dailyduel://">Открыть в приложении</a>
+<h2>Ещё нет Daily Duel?</h2>
+<p data-install="duel" hidden>Скачай приложение, затем снова нажми на эту ссылку или введи код в разделе <b>Дуэль › Код приглашения</b>.</p>
+<p data-install="live" hidden>Скачай приложение, затем снова нажми на эту ссылку или введи код в разделе <b>Дуэль › Код приглашения</b>.</p>
+<p data-install="friend" hidden>Скачай приложение, затем снова нажми на эту ссылку или введи код в разделе <b>Профиль › Друзья › Добавить друга</b>.</p>
+<p>Daily Duel скоро появится в App Store и Google Play.</p>
+</div>
+<div id="bad" hidden>
+<h1>Приглашение в Daily Duel</h1>
+<p>Эта ссылка-приглашение неполная или повреждена. Попроси друга отправить её ещё раз.</p>
+</div>
+<noscript><h1>Приглашение в Daily Duel</h1><p>Друг приглашает тебя в Daily Duel: короткие игры для ума, ежедневное испытание и дуэли.</p><a class="btn primary" href="dailyduel://">Открыть в приложении</a></noscript>
+</div>
+<footer><span>Эта страница не использует cookie и отслеживание.</span><a href="../privacy">Политика конфиденциальности</a><select id="lang" aria-label="Language"><option value="en">English</option><option value="es">Español</option><option value="pt">Português (Brasil)</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="tr">Türkçe</option><option value="ar">العربية</option><option value="ru" selected>Русский</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="id">Bahasa Indonesia</option><option value="hi">हिन्दी</option></select></footer>
+</main>
+<script>(function(){
+var page="ru",langs=["en","es","pt","fr","de","tr","ar","ru","ja","ko","id","hi"];
+var q=new URLSearchParams(location.search);
+function go(l){location.replace('../../'+l+'/invite/?keep'+location.hash);}
+if(!q.has('keep')){
+  var want=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).toLowerCase().split('-')[0];});
+  for(var i=0;i<want.length;i++){if(langs.indexOf(want[i])>=0){if(want[i]!==page){go(want[i]);return;}break;}}
+}
+document.getElementById('lang').addEventListener('change',function(e){go(e.target.value);});
+var h=new URLSearchParams(location.hash.slice(1)),kind=null,code='';
+['duel','live','friend'].forEach(function(k){if(!kind&&h.has(k)){kind=k;code=String(h.get(k)).toUpperCase();}});
+if(!kind||!new RegExp("^[A-HJ-NP-Z2-9]{6,8}$").test(code)){document.getElementById('bad').hidden=false;return;}
+var open={duel:function(){return 'dailyduel://davet/' + code;},live:function(){return 'dailyduel://canli?code=' + code;},friend:function(){return 'dailyduel://ekle/' + code;}}[kind]();
+document.querySelector('[data-kind="'+kind+'"]').hidden=false;
+document.querySelector('[data-install="'+kind+'"]').hidden=false;
+document.getElementById('code').textContent=code;
+var a=document.getElementById('open');a.href=open;
+document.getElementById('invite').hidden=false;
+var c=document.getElementById('copy');
+if(navigator.clipboard){c.addEventListener('click',function(){navigator.clipboard.writeText(code).then(function(){c.textContent=c.getAttribute('data-done');});});}else{c.hidden=true;}
+})();</script>
+</body>
+</html>

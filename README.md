@@ -19,4 +19,6 @@ Public pages of MobilStudio apps: privacy policies, terms of use and account del
 | Bahasa Indonesia | [Kebijakan Privasi](daily-duel/id/privacy.md) | [Ketentuan Penggunaan](daily-duel/id/terms.md) | [Hapus Akun](daily-duel/id/delete-account.md) |
 | हिन्दी | [गोपनीयता नीति](daily-duel/hi/privacy.md) | [उपयोग की शर्तें](daily-duel/hi/terms.md) | [खाता मिटाओ](daily-duel/hi/delete-account.md) |
 
+Shared invite links open `daily-duel/<language>/invite/` (the code is in the part after #, which is never sent to the server).
+
 Contact: [dailyduel.destek@gmail.com](mailto:dailyduel.destek@gmail.com)
