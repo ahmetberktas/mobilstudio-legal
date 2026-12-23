@@ -42,7 +42,7 @@ La detección de trampas es automática: un resultado que parece superar los lí
 ## Quién ve tus datos
 
 - Otros jugadores: tu apodo, el color de tu avatar, tu país, tu liga, tu ELO, tu título, tus insignias y tus puntuaciones aparecen en clasificaciones, duelos y clubes. Tus registros de jugadas pueden reproducirse ante tus rivales como rival fantasma en los duelos.
-- Nuestros proveedores de servicios, que actúan solo en nuestro nombre y siguiendo nuestras instrucciones: Supabase (servidor y base de datos; los datos se guardan en Fráncfort, Alemania), Google (anuncios de AdMob y notificaciones de Android), Apple (App Store y notificaciones de iOS), RevenueCat (gestión de membresías), Expo (envío de notificaciones push).
+- Nuestros proveedores de servicios, que actúan solo en nuestro nombre y siguiendo nuestras instrucciones: Supabase (servidor y base de datos; los datos se guardan en Fráncfort, Alemania), Google (inicio de sesión con Google, anuncios de AdMob y notificaciones de Android), Apple (inicio de sesión con Apple, App Store y notificaciones de iOS), RevenueCat (gestión de membresías), Expo (envío de notificaciones push).
 - Las autoridades, cuando la ley lo exija.
 
 No vendemos tus datos. Según algunas leyes estatales de EE. UU., compartir datos para publicidad personalizada puede considerarse "compartir"; puedes oponerte en las preferencias de anuncios de Ajustes.

@@ -42,7 +42,7 @@ La détection de la triche est automatisée : un résultat qui semble dépasser 
 ## Qui voit tes données
 
 - Les autres joueurs : ton pseudo, la couleur de ton avatar, ton pays, ta ligue, ton ELO, ton titre, tes badges et tes scores apparaissent dans les classements, les duels et les clubs. Les enregistrements de tes coups peuvent être rejoués à des adversaires comme adversaire fantôme lors des duels.
-- Nos prestataires, qui agissent uniquement pour notre compte et selon nos instructions : Supabase (serveur et base de données ; les données sont stockées à Francfort, en Allemagne), Google (publicités AdMob et notifications Android), Apple (App Store et notifications iOS), RevenueCat (gestion des abonnements), Expo (acheminement des notifications push).
+- Nos prestataires, qui agissent uniquement pour notre compte et selon nos instructions : Supabase (serveur et base de données ; les données sont stockées à Francfort, en Allemagne), Google (connexion avec Google, publicités AdMob et notifications Android), Apple (connexion avec Apple, App Store et notifications iOS), RevenueCat (gestion des abonnements), Expo (acheminement des notifications push).
 - Les autorités, lorsque la loi l'exige.
 
 Nous ne vendons pas tes données. Selon certaines lois d'États américains, le partage de données pour la publicité personnalisée peut être considéré comme un « partage » ; tu peux t'y opposer dans les préférences publicitaires des Réglages.

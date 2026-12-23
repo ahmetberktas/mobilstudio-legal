@@ -42,7 +42,7 @@ Cheat detection is automated: a result that looks beyond human limits is not cou
 ## Who sees your data
 
 - Other players: your nickname, avatar color, country, league, ELO, title, badges and scores appear in rankings, duels and clubs. Your move records may be replayed to opponents as a ghost opponent in duels.
-- Our service providers, working only on our behalf and on our instructions: Supabase (server and database; data is stored in Frankfurt, Germany), Google (AdMob ads and Android notifications), Apple (App Store and iOS notifications), RevenueCat (membership management), Expo (delivery of push notifications).
+- Our service providers, working only on our behalf and on our instructions: Supabase (server and database; data is stored in Frankfurt, Germany), Google (Sign in with Google, AdMob ads and Android notifications), Apple (Sign in with Apple, App Store and iOS notifications), RevenueCat (membership management), Expo (delivery of push notifications).
 - Authorities, where the law requires it.
 
 We don't sell your data. Under some US state laws, sharing data for personalized advertising may count as "sharing"; you can opt out in the ad preferences in Settings.

@@ -42,7 +42,7 @@ Die Betrugserkennung ist automatisiert: Ein Ergebnis, das jenseits menschlicher 
 ## Wer deine Daten sieht
 
 - Andere Spieler: Dein Spitzname, deine Avatarfarbe, dein Land, deine Liga, dein ELO, dein Titel, deine Abzeichen und deine Wertungen erscheinen in Ranglisten, Duellen und Clubs. Deine Zugaufzeichnungen können Gegnern in Duellen als Geistergegner vorgespielt werden.
-- Unsere Dienstleister, die nur in unserem Auftrag und nach unseren Weisungen arbeiten: Supabase (Server und Datenbank; die Daten liegen in Frankfurt, Deutschland), Google (AdMob-Werbung und Android-Benachrichtigungen), Apple (App Store und iOS-Benachrichtigungen), RevenueCat (Verwaltung von Mitgliedschaften), Expo (Zustellung von Push-Benachrichtigungen).
+- Unsere Dienstleister, die nur in unserem Auftrag und nach unseren Weisungen arbeiten: Supabase (Server und Datenbank; die Daten liegen in Frankfurt, Deutschland), Google (Anmeldung mit Google, AdMob-Werbung und Android-Benachrichtigungen), Apple (Anmeldung mit Apple, App Store und iOS-Benachrichtigungen), RevenueCat (Verwaltung von Mitgliedschaften), Expo (Zustellung von Push-Benachrichtigungen).
 - Behörden, wenn das Gesetz es verlangt.
 
 Wir verkaufen deine Daten nicht. Nach einigen Gesetzen von US-Bundesstaaten kann die Weitergabe von Daten für personalisierte Werbung als „Teilen" gelten; du kannst dem in den Werbeeinstellungen unter Einstellungen widersprechen.

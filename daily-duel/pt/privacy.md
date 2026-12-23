@@ -42,7 +42,7 @@ A detecção de trapaças é automática: um resultado que parece ir além dos l
 ## Quem vê seus dados
 
 - Outros jogadores: seu apelido, a cor do seu avatar, seu país, sua liga, seu ELO, seu título, suas insígnias e suas pontuações aparecem em rankings, duelos e clubes. Seus registros de jogadas podem ser reproduzidos para adversários como rival fantasma nos duelos.
-- Nossos prestadores de serviço, que atuam apenas em nosso nome e conforme nossas instruções: Supabase (servidor e banco de dados; os dados ficam em Frankfurt, Alemanha), Google (anúncios do AdMob e notificações do Android), Apple (App Store e notificações do iOS), RevenueCat (gestão de assinaturas), Expo (entrega de notificações push).
+- Nossos prestadores de serviço, que atuam apenas em nosso nome e conforme nossas instruções: Supabase (servidor e banco de dados; os dados ficam em Frankfurt, Alemanha), Google (login com Google, anúncios do AdMob e notificações do Android), Apple (login com Apple, App Store e notificações do iOS), RevenueCat (gestão de assinaturas), Expo (entrega de notificações push).
 - Autoridades, quando a lei exigir.
 
 Não vendemos seus dados. Segundo algumas leis estaduais dos EUA, compartilhar dados para publicidade personalizada pode ser considerado "compartilhamento"; você pode se opor nas preferências de anúncios em Configurações.

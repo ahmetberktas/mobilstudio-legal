@@ -42,7 +42,7 @@ Deteksi kecurangan berjalan otomatis: hasil yang tampak melampaui batas kemampua
 ## Siapa yang melihat datamu
 
 - Pemain lain: nama panggilan, warna avatar, negara, liga, ELO, gelar, lencana, dan skormu muncul di peringkat, duel, dan klub. Rekaman langkahmu dapat diputar ulang kepada lawan sebagai lawan bayangan dalam duel.
-- Penyedia layanan kami, yang bekerja hanya atas nama kami dan sesuai instruksi kami: Supabase (server dan basis data; data disimpan di Frankfurt, Jerman), Google (iklan AdMob dan notifikasi Android), Apple (App Store dan notifikasi iOS), RevenueCat (pengelolaan keanggotaan), Expo (pengiriman notifikasi push).
+- Penyedia layanan kami, yang bekerja hanya atas nama kami dan sesuai instruksi kami: Supabase (server dan basis data; data disimpan di Frankfurt, Jerman), Google (masuk dengan Google, iklan AdMob dan notifikasi Android), Apple (masuk dengan Apple, App Store dan notifikasi iOS), RevenueCat (pengelolaan keanggotaan), Expo (pengiriman notifikasi push).
 - Pihak berwenang, jika diwajibkan oleh hukum.
 
 Kami tidak menjual datamu. Menurut hukum di beberapa negara bagian AS, berbagi data untuk iklan yang dipersonalisasi dapat dianggap sebagai "berbagi"; kamu dapat menolaknya di preferensi iklan pada Pengaturan.

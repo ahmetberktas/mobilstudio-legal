@@ -42,7 +42,7 @@ Hile denetimi otomatiktir: insan sınırlarının ötesinde görünen bir sonuç
 ## Verilerini kimler görür
 
 - Diğer oyuncular: takma adın, avatar rengin, ülken, ligin, ELO'n, unvanın, rozetlerin ve skorların sıralamalarda, düellolarda ve kulüplerde görünür. Hamle kayıtların, düellolarda rakiplerine hayalet rakip olarak oynatılabilir.
-- Yalnızca bizim adımıza ve talimatımızla çalışan hizmet sağlayıcılarımız: Supabase (sunucu ve veritabanı; veriler Frankfurt, Almanya'da tutulur), Google (AdMob reklamları ve Android bildirimleri), Apple (App Store ve iOS bildirimleri), RevenueCat (üyelik yönetimi), Expo (telefon bildirimlerinin iletilmesi).
+- Yalnızca bizim adımıza ve talimatımızla çalışan hizmet sağlayıcılarımız: Supabase (sunucu ve veritabanı; veriler Frankfurt, Almanya'da tutulur), Google (Google ile giriş, AdMob reklamları ve Android bildirimleri), Apple (Apple ile giriş, App Store ve iOS bildirimleri), RevenueCat (üyelik yönetimi), Expo (telefon bildirimlerinin iletilmesi).
 - Yasaların zorunlu kıldığı durumlarda yetkili makamlar.
 
 Verilerini satmıyoruz. ABD'nin bazı eyalet yasalarına göre kişiselleştirilmiş reklam için veri paylaşımı "paylaşma" sayılabilir; buna Ayarlar'daki reklam tercihlerinden itiraz edebilirsin.
