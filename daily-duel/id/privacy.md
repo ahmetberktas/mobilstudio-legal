@@ -25,10 +25,10 @@ Kebijakan ini menjelaskan data pribadi apa yang diproses oleh [COMPANY] ("kami")
 - Usia: hanya tahun lahirmu (kami tidak menanyakan tanggal atau bulan). Digunakan untuk menerapkan batas usia dan menentukan apakah iklan yang dipersonalisasi boleh ditampilkan.
 - Permainan: permainan yang kamu mainkan, skor, rekaman langkah beserta waktunya, duel, dan turnamen. Rekaman langkah disimpan untuk memastikan skor diperoleh secara jujur dan untuk diputar ulang kepada pemain lain sebagai "lawan bayangan".
 - Sosial: pertemanan, permintaan pertemanan, pemain yang kamu blokir, laporan yang kamu kirim, keanggotaan klub, pesan siap pakai dan reaksi yang kamu kirim di klub, serta notifikasi dalam aplikasi. Aplikasi ini tidak memiliki obrolan teks bebas.
-- Teknis: saat kamu terhubung ke server kami, alamat IP serta informasi aplikasi dan perangkatmu disimpan sebentar di log server. Bahasa, waktu pengingat, dan status permainan hanya disimpan di ponselmu.
+- Teknis: saat kamu terhubung ke server kami, alamat IP serta informasi aplikasi dan perangkatmu disimpan sebentar di log server. Waktu pengingat dan status permainan hanya disimpan di ponselmu.
 - Iklan: iklan ditampilkan oleh Google AdMob. AdMob dapat memproses ID iklan perangkatmu, alamat IP, dan interaksimu dengan iklan. Iklan yang dipersonalisasi hanya ditampilkan dengan izinmu: melalui jendela persetujuan di Wilayah Ekonomi Eropa, Inggris, dan Swiss, serta melalui izin pelacakan Apple di iOS. Saat kamu menonton iklan berhadiah, ID akunmu dan jenis hadiah dikirim ke Google agar hadiah bisa diberikan kepadamu; Google memberi tahu server kami bahwa iklan sudah ditonton.
 - Pembelian: pembayaran diproses oleh Apple App Store atau Google Play; kami tidak pernah melihat data kartumu. Catatan pembelianmu diproses melalui RevenueCat agar kami dapat mengelola keanggotaanmu.
-- Notifikasi: jika kamu mengizinkan notifikasi push, token notifikasi perangkatmu disimpan agar kami dapat mengirimkannya. Pengingat harian dijadwalkan oleh ponselmu sendiri.
+- Notifikasi: jika kamu mengizinkan notifikasi push, token notifikasi perangkatmu, bahasa aplikasi (notifikasi ditulis dalam bahasa itu), dan selisih zona waktumu (untuk jam tenang di malam hari) disimpan agar kami dapat mengirimkannya. Kamu bisa memilih jenis notifikasi yang kamu inginkan di Pengaturan. Pengingat harian dijadwalkan oleh ponselmu sendiri.
 
 ## Mengapa kami memproses data dan apa dasar hukumnya
 
@@ -42,14 +42,14 @@ Deteksi kecurangan berjalan otomatis: hasil yang tampak melampaui batas kemampua
 ## Siapa yang melihat datamu
 
 - Pemain lain: nama panggilan, warna avatar, negara, liga, ELO, gelar, lencana, dan skormu muncul di peringkat, duel, dan klub. Rekaman langkahmu dapat diputar ulang kepada lawan sebagai lawan bayangan dalam duel.
-- Penyedia layanan kami, yang bekerja hanya atas nama kami dan sesuai instruksi kami: Supabase (server dan basis data; data disimpan di Frankfurt, Jerman), Google (iklan AdMob dan notifikasi Android), Apple (App Store dan notifikasi iOS), RevenueCat (pengelolaan keanggotaan).
+- Penyedia layanan kami, yang bekerja hanya atas nama kami dan sesuai instruksi kami: Supabase (server dan basis data; data disimpan di Frankfurt, Jerman), Google (iklan AdMob dan notifikasi Android), Apple (App Store dan notifikasi iOS), RevenueCat (pengelolaan keanggotaan), Expo (pengiriman notifikasi push).
 - Pihak berwenang, jika diwajibkan oleh hukum.
 
 Kami tidak menjual datamu. Menurut hukum di beberapa negara bagian AS, berbagi data untuk iklan yang dipersonalisasi dapat dianggap sebagai "berbagi"; kamu dapat menolaknya di preferensi iklan pada Pengaturan.
 
 ## Transfer ke luar negeri
 
-Server kami berada di Uni Eropa. Beberapa penyedia layanan kami (Google, Apple, RevenueCat) dapat memproses data di negara lain, termasuk Amerika Serikat. Transfer ini didasarkan pada perlindungan hukum seperti Klausul Kontrak Standar Komisi Eropa atau Kerangka Privasi Data UE-AS.
+Server kami berada di Uni Eropa. Beberapa penyedia layanan kami (Google, Apple, RevenueCat, Expo) dapat memproses data di negara lain, termasuk Amerika Serikat. Transfer ini didasarkan pada perlindungan hukum seperti Klausul Kontrak Standar Komisi Eropa atau Kerangka Privasi Data UE-AS.
 
 ## Berapa lama kami menyimpan data
 
@@ -58,6 +58,7 @@ Server kami berada di Uni Eropa. Beberapa penyedia layanan kami (Google, Apple, 
 - Laporan: setelah ditinjau, selama diperlukan untuk mencegah penyalahgunaan. Jika kamu menghapus akunmu, namamu dihapus dari laporan yang kamu kirim.
 - Log server: paling lama 90 hari.
 - Catatan iklan berhadiah: 90 hari.
+- Token notifikasi: dihapus jika ponsel tidak digunakan selama 120 hari, jika aplikasi dihapus dari ponsel, atau jika kamu menghapus akunmu. Catatan notifikasi push yang terkirim: 7 hari.
 - Catatan pembelian: selama diwajibkan oleh hukum.
 
 ## Hak-hakmu

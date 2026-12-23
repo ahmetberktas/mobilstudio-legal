@@ -25,10 +25,10 @@ This policy explains which personal data [COMPANY] ("we") processes in the Daily
 - Age: only your birth year (we do not ask for the day or month). It is used to apply the age limit and to decide whether personalized ads may be shown.
 - Gameplay: the games you play, scores, move records and their timing, duels and tournaments. Move records are kept to verify that a score is fair and to replay them to other players as a "ghost opponent".
 - Social: friendships, friend requests, players you block, reports you make, club membership, the preset messages and reactions you send in your club, and in-app notifications. The app has no free-text chat.
-- Technical: when you connect to our server, your IP address and app and device details are kept briefly in server logs. Your language, reminder time and game state are stored only on your phone.
+- Technical: when you connect to our server, your IP address and app and device details are kept briefly in server logs. Your reminder time and game state are stored only on your phone.
 - Ads: ads are served by Google AdMob. AdMob may process your device's advertising ID, your IP address and your interactions with ads. Personalized ads are shown only with your permission: through a consent prompt in the European Economic Area, the United Kingdom and Switzerland, and through Apple's tracking permission on iOS. When you watch a rewarded ad, your account ID and the type of reward are passed to Google so that the reward can be given to you; Google tells our server that the ad was watched.
 - Purchases: payments are handled by the Apple App Store or Google Play; we never see your card details. Your purchase records are processed through RevenueCat so we can manage your membership.
-- Notifications: if you allow push notifications, your device's notification token is stored so we can send them. The daily reminder is scheduled by your phone itself.
+- Notifications: if you allow push notifications, your device's notification token, the app's language (notifications are written in it) and your time zone offset (for quiet hours at night) are stored so we can send them. You can choose which kinds of notifications you want in Settings. The daily reminder is scheduled by your phone itself.
 
 ## Why we process data and on what legal basis
 
@@ -42,14 +42,14 @@ Cheat detection is automated: a result that looks beyond human limits is not cou
 ## Who sees your data
 
 - Other players: your nickname, avatar color, country, league, ELO, title, badges and scores appear in rankings, duels and clubs. Your move records may be replayed to opponents as a ghost opponent in duels.
-- Our service providers, working only on our behalf and on our instructions: Supabase (server and database; data is stored in Frankfurt, Germany), Google (AdMob ads and Android notifications), Apple (App Store and iOS notifications), RevenueCat (membership management).
+- Our service providers, working only on our behalf and on our instructions: Supabase (server and database; data is stored in Frankfurt, Germany), Google (AdMob ads and Android notifications), Apple (App Store and iOS notifications), RevenueCat (membership management), Expo (delivery of push notifications).
 - Authorities, where the law requires it.
 
 We don't sell your data. Under some US state laws, sharing data for personalized advertising may count as "sharing"; you can opt out in the ad preferences in Settings.
 
 ## International transfers
 
-Our servers are in the European Union. Some of our service providers (Google, Apple, RevenueCat) may process data in other countries, including the United States. These transfers rely on legal safeguards such as the European Commission's Standard Contractual Clauses or the EU-US Data Privacy Framework.
+Our servers are in the European Union. Some of our service providers (Google, Apple, RevenueCat, Expo) may process data in other countries, including the United States. These transfers rely on legal safeguards such as the European Commission's Standard Contractual Clauses or the EU-US Data Privacy Framework.
 
 ## How long we keep data
 
@@ -58,6 +58,7 @@ Our servers are in the European Union. Some of our service providers (Google, Ap
 - Reports: after review, for as long as needed to prevent abuse. If you delete your account, your name is removed from the reports you made.
 - Server logs: up to 90 days.
 - Rewarded ad records: 90 days.
+- Notification tokens: deleted when the phone has not been used for 120 days, when the app is removed from the phone, or when you delete your account. Records of sent push notifications: 7 days.
 - Purchase records: for as long as the law requires.
 
 ## Your rights

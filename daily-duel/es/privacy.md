@@ -25,10 +25,10 @@ Esta política explica qué datos personales trata [COMPANY] ("nosotros") en la 
 - Edad: solo tu año de nacimiento (no pedimos el día ni el mes). Se usa para aplicar el límite de edad y decidir si se pueden mostrar anuncios personalizados.
 - Juego: los juegos que juegas, puntuaciones, registros de jugadas y sus tiempos, duelos y torneos. Los registros de jugadas se guardan para verificar que una puntuación es limpia y para reproducirlos ante otros jugadores como "rival fantasma".
 - Social: amistades, solicitudes de amistad, jugadores que bloqueas, denuncias que haces, membresía del club, los mensajes predefinidos y reacciones que envías en tu club y las notificaciones de la app. La app no tiene chat de texto libre.
-- Técnicos: cuando te conectas a nuestro servidor, tu dirección IP y datos de la app y del dispositivo se guardan brevemente en los registros del servidor. Tu idioma, la hora del recordatorio y el estado del juego se guardan solo en tu teléfono.
+- Técnicos: cuando te conectas a nuestro servidor, tu dirección IP y datos de la app y del dispositivo se guardan brevemente en los registros del servidor. La hora del recordatorio y el estado del juego se guardan solo en tu teléfono.
 - Anuncios: los anuncios los muestra Google AdMob. AdMob puede tratar el identificador de publicidad de tu dispositivo, tu dirección IP y tus interacciones con los anuncios. Los anuncios personalizados solo se muestran con tu permiso: mediante una ventana de consentimiento en el Espacio Económico Europeo, el Reino Unido y Suiza, y mediante el permiso de seguimiento de Apple en iOS. Cuando ves un anuncio con recompensa, tu ID de cuenta y el tipo de recompensa se envían a Google para poder darte la recompensa; Google avisa a nuestro servidor de que viste el anuncio.
 - Compras: los pagos los gestionan Apple App Store o Google Play; nunca vemos los datos de tu tarjeta. Tus registros de compra se tratan a través de RevenueCat para que podamos gestionar tu membresía.
-- Notificaciones: si permites las notificaciones push, se guarda el token de notificaciones de tu dispositivo para poder enviarlas. El recordatorio diario lo programa tu propio teléfono.
+- Notificaciones: si permites las notificaciones push, se guardan el token de notificaciones de tu dispositivo, el idioma de la app (las notificaciones se escriben en él) y tu diferencia horaria (para las horas de silencio nocturno) para poder enviarlas. En Ajustes puedes elegir qué tipos de notificaciones quieres. El recordatorio diario lo programa tu propio teléfono.
 
 ## Por qué tratamos los datos y con qué base legal
 
@@ -42,14 +42,14 @@ La detección de trampas es automática: un resultado que parece superar los lí
 ## Quién ve tus datos
 
 - Otros jugadores: tu apodo, el color de tu avatar, tu país, tu liga, tu ELO, tu título, tus insignias y tus puntuaciones aparecen en clasificaciones, duelos y clubes. Tus registros de jugadas pueden reproducirse ante tus rivales como rival fantasma en los duelos.
-- Nuestros proveedores de servicios, que actúan solo en nuestro nombre y siguiendo nuestras instrucciones: Supabase (servidor y base de datos; los datos se guardan en Fráncfort, Alemania), Google (anuncios de AdMob y notificaciones de Android), Apple (App Store y notificaciones de iOS), RevenueCat (gestión de membresías).
+- Nuestros proveedores de servicios, que actúan solo en nuestro nombre y siguiendo nuestras instrucciones: Supabase (servidor y base de datos; los datos se guardan en Fráncfort, Alemania), Google (anuncios de AdMob y notificaciones de Android), Apple (App Store y notificaciones de iOS), RevenueCat (gestión de membresías), Expo (envío de notificaciones push).
 - Las autoridades, cuando la ley lo exija.
 
 No vendemos tus datos. Según algunas leyes estatales de EE. UU., compartir datos para publicidad personalizada puede considerarse "compartir"; puedes oponerte en las preferencias de anuncios de Ajustes.
 
 ## Transferencias internacionales
 
-Nuestros servidores están en la Unión Europea. Algunos de nuestros proveedores (Google, Apple, RevenueCat) pueden tratar datos en otros países, incluido Estados Unidos. Estas transferencias se basan en garantías legales como las Cláusulas Contractuales Tipo de la Comisión Europea o el Marco de Privacidad de Datos UE-EE. UU.
+Nuestros servidores están en la Unión Europea. Algunos de nuestros proveedores (Google, Apple, RevenueCat, Expo) pueden tratar datos en otros países, incluido Estados Unidos. Estas transferencias se basan en garantías legales como las Cláusulas Contractuales Tipo de la Comisión Europea o el Marco de Privacidad de Datos UE-EE. UU.
 
 ## Cuánto tiempo conservamos los datos
 
@@ -58,6 +58,7 @@ Nuestros servidores están en la Unión Europea. Algunos de nuestros proveedores
 - Denuncias: tras su revisión, el tiempo necesario para prevenir abusos. Si eliminas tu cuenta, tu nombre se quita de las denuncias que hiciste.
 - Registros del servidor: hasta 90 días.
 - Registros de anuncios con recompensa: 90 días.
+- Tokens de notificaciones: se eliminan si el teléfono no se usa durante 120 días, si desinstalas la app del teléfono o si eliminas tu cuenta. Registros de notificaciones push enviadas: 7 días.
 - Registros de compra: el tiempo que exija la ley.
 
 ## Tus derechos

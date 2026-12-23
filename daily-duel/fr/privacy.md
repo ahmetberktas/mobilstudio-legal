@@ -25,10 +25,10 @@ Cette politique explique quelles données personnelles [COMPANY] (« nous ») tr
 - Âge : uniquement ton année de naissance (nous ne demandons ni le jour ni le mois). Elle sert à appliquer la limite d’âge et à décider si des publicités personnalisées peuvent être affichées.
 - Jeu : les jeux auxquels tu joues, les scores, les enregistrements de tes coups et leur chronologie, les duels et les tournois. Les enregistrements de coups sont conservés pour vérifier qu'un score est honnête et pour les rejouer à d'autres joueurs comme « adversaire fantôme ».
 - Social : amitiés, demandes d'ami, joueurs que tu bloques, signalements que tu fais, appartenance à un club, messages prédéfinis et réactions que tu envoies dans ton club, et notifications dans l'appli. L'appli n'a pas de chat en texte libre.
-- Technique : lorsque tu te connectes à notre serveur, ton adresse IP et des informations sur l'appli et l'appareil sont brièvement conservées dans les journaux du serveur. Ta langue, l'heure de ton rappel et l'état du jeu sont stockés uniquement sur ton téléphone.
+- Technique : lorsque tu te connectes à notre serveur, ton adresse IP et des informations sur l'appli et l'appareil sont brièvement conservées dans les journaux du serveur. L'heure de ton rappel et l'état du jeu sont stockés uniquement sur ton téléphone.
 - Publicités : les publicités sont diffusées par Google AdMob. AdMob peut traiter l'identifiant publicitaire de ton appareil, ton adresse IP et tes interactions avec les publicités. Les publicités personnalisées ne sont affichées qu'avec ton autorisation : via une fenêtre de consentement dans l'Espace économique européen, au Royaume-Uni et en Suisse, et via l'autorisation de suivi d'Apple sur iOS. Quand tu regardes une publicité récompensée, l’identifiant de ton compte et le type de récompense sont transmis à Google pour que la récompense puisse t’être donnée ; Google indique à notre serveur que la publicité a été vue.
 - Achats : les paiements sont gérés par l'App Store d'Apple ou Google Play ; nous ne voyons jamais les données de ta carte. Tes historiques d'achat sont traités via RevenueCat pour que nous puissions gérer ton abonnement.
-- Notifications : si tu autorises les notifications push, le jeton de notification de ton appareil est conservé pour pouvoir te les envoyer. Le rappel quotidien est programmé par ton téléphone lui-même.
+- Notifications : si tu autorises les notifications push, le jeton de notification de ton appareil, la langue de l'appli (les notifications sont rédigées dans cette langue) et ton décalage horaire (pour les heures calmes la nuit) sont conservés pour pouvoir te les envoyer. Tu peux choisir les types de notifications que tu veux dans les Réglages. Le rappel quotidien est programmé par ton téléphone lui-même.
 
 ## Pourquoi nous traitons ces données et sur quelle base légale
 
@@ -42,14 +42,14 @@ La détection de la triche est automatisée : un résultat qui semble dépasser 
 ## Qui voit tes données
 
 - Les autres joueurs : ton pseudo, la couleur de ton avatar, ton pays, ta ligue, ton ELO, ton titre, tes badges et tes scores apparaissent dans les classements, les duels et les clubs. Les enregistrements de tes coups peuvent être rejoués à des adversaires comme adversaire fantôme lors des duels.
-- Nos prestataires, qui agissent uniquement pour notre compte et selon nos instructions : Supabase (serveur et base de données ; les données sont stockées à Francfort, en Allemagne), Google (publicités AdMob et notifications Android), Apple (App Store et notifications iOS), RevenueCat (gestion des abonnements).
+- Nos prestataires, qui agissent uniquement pour notre compte et selon nos instructions : Supabase (serveur et base de données ; les données sont stockées à Francfort, en Allemagne), Google (publicités AdMob et notifications Android), Apple (App Store et notifications iOS), RevenueCat (gestion des abonnements), Expo (acheminement des notifications push).
 - Les autorités, lorsque la loi l'exige.
 
 Nous ne vendons pas tes données. Selon certaines lois d'États américains, le partage de données pour la publicité personnalisée peut être considéré comme un « partage » ; tu peux t'y opposer dans les préférences publicitaires des Réglages.
 
 ## Transferts internationaux
 
-Nos serveurs sont situés dans l'Union européenne. Certains de nos prestataires (Google, Apple, RevenueCat) peuvent traiter des données dans d'autres pays, notamment aux États-Unis. Ces transferts reposent sur des garanties légales comme les clauses contractuelles types de la Commission européenne ou le cadre de protection des données UE-États-Unis.
+Nos serveurs sont situés dans l'Union européenne. Certains de nos prestataires (Google, Apple, RevenueCat, Expo) peuvent traiter des données dans d'autres pays, notamment aux États-Unis. Ces transferts reposent sur des garanties légales comme les clauses contractuelles types de la Commission européenne ou le cadre de protection des données UE-États-Unis.
 
 ## Durée de conservation
 
@@ -58,6 +58,7 @@ Nos serveurs sont situés dans l'Union européenne. Certains de nos prestataires
 - Signalements : après examen, aussi longtemps que nécessaire pour prévenir les abus. Si tu supprimes ton compte, ton nom est retiré des signalements que tu as faits.
 - Journaux du serveur : 90 jours au maximum.
 - Données des publicités récompensées : 90 jours.
+- Jetons de notification : supprimés si le téléphone n'est pas utilisé pendant 120 jours, si tu désinstalles l'appli du téléphone ou si tu supprimes ton compte. Traces des notifications push envoyées : 7 jours.
 - Historiques d'achat : aussi longtemps que la loi l'exige.
 
 ## Tes droits

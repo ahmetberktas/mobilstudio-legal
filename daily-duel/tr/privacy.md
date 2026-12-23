@@ -25,10 +25,10 @@ Bu politika, [COMPANY] ("biz") tarafından sunulan Daily Duel uygulamasında han
 - Yaş: yalnızca doğum yılın (gün ve ay sorulmaz). Yaş sınırını uygulamak ve kişiselleştirilmiş reklam gösterilip gösterilemeyeceğine karar vermek için kullanılır.
 - Oyun: oynadığın oyunlar, skorlar, hamle kayıtları ve zamanları, düellolar ve turnuvalar. Hamle kayıtları skorun hilesiz olduğunu doğrulamak ve başka oyunculara "hayalet rakip" olarak oynatmak için saklanır.
 - Sosyal: arkadaşlıklar, arkadaşlık istekleri, engellediğin oyuncular, yaptığın şikâyetler, kulüp üyeliği, kulüpte gönderdiğin hazır mesajlar ve tepkiler, uygulama içi bildirimler. Uygulamada serbest yazılı sohbet yoktur.
-- Teknik: sunucuya bağlandığında IP adresin ve uygulama ile cihaz bilgileri sunucu kayıtlarında kısa süre tutulur. Dil, hatırlatıcı saati ve oyun durumu yalnızca telefonunda saklanır.
+- Teknik: sunucuya bağlandığında IP adresin ve uygulama ile cihaz bilgileri sunucu kayıtlarında kısa süre tutulur. Hatırlatıcı saati ve oyun durumu yalnızca telefonunda saklanır.
 - Reklamlar: reklamlar Google AdMob ile gösterilir. AdMob cihazının reklam kimliğini, IP adresini ve reklamlarla etkileşimini işleyebilir. Kişiselleştirilmiş reklam yalnızca izin verirsen gösterilir: Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de izin penceresiyle, iOS'ta Apple'ın takip izniyle. Ödüllü bir reklam izlediğinde, ödülün sana verilebilmesi için hesap kimliğin ve ödülün türü Google'a iletilir; Google reklamın izlendiğini sunucumuza bildirir.
 - Satın almalar: ödemeleri Apple App Store veya Google Play alır; kart bilgilerini görmeyiz. Satın alma kayıtların, üyeliğini yönetebilmemiz için RevenueCat aracılığıyla işlenir.
-- Bildirimler: telefon bildirimlerine izin verirsen bildirim gönderebilmek için cihazının bildirim belirteci saklanır. Günlük hatırlatıcı telefonun kendisinde zamanlanır.
+- Bildirimler: telefon bildirimlerine izin verirsen bildirim gönderebilmek için cihazının bildirim belirteci, uygulamanın dili (bildirim o dilde yazılır) ve saat dilimi farkı (gece sessiz saatleri için) saklanır. Hangi bildirim türlerini istediğini Ayarlar'dan seçebilirsin. Günlük hatırlatıcı telefonun kendisinde zamanlanır.
 
 ## Verileri neden ve hangi hukuki sebeple işliyoruz
 
@@ -42,14 +42,14 @@ Hile denetimi otomatiktir: insan sınırlarının ötesinde görünen bir sonuç
 ## Verilerini kimler görür
 
 - Diğer oyuncular: takma adın, avatar rengin, ülken, ligin, ELO'n, unvanın, rozetlerin ve skorların sıralamalarda, düellolarda ve kulüplerde görünür. Hamle kayıtların, düellolarda rakiplerine hayalet rakip olarak oynatılabilir.
-- Yalnızca bizim adımıza ve talimatımızla çalışan hizmet sağlayıcılarımız: Supabase (sunucu ve veritabanı; veriler Frankfurt, Almanya'da tutulur), Google (AdMob reklamları ve Android bildirimleri), Apple (App Store ve iOS bildirimleri), RevenueCat (üyelik yönetimi).
+- Yalnızca bizim adımıza ve talimatımızla çalışan hizmet sağlayıcılarımız: Supabase (sunucu ve veritabanı; veriler Frankfurt, Almanya'da tutulur), Google (AdMob reklamları ve Android bildirimleri), Apple (App Store ve iOS bildirimleri), RevenueCat (üyelik yönetimi), Expo (telefon bildirimlerinin iletilmesi).
 - Yasaların zorunlu kıldığı durumlarda yetkili makamlar.
 
 Verilerini satmıyoruz. ABD'nin bazı eyalet yasalarına göre kişiselleştirilmiş reklam için veri paylaşımı "paylaşma" sayılabilir; buna Ayarlar'daki reklam tercihlerinden itiraz edebilirsin.
 
 ## Yurt dışına aktarım
 
-Sunucularımız Avrupa Birliği'ndedir. Bazı hizmet sağlayıcılarımız (Google, Apple, RevenueCat) verileri ABD dahil başka ülkelerde işleyebilir. Bu aktarımlar Avrupa Komisyonu'nun standart sözleşme hükümleri veya AB-ABD Veri Gizliliği Çerçevesi gibi yasal güvencelere dayanır.
+Sunucularımız Avrupa Birliği'ndedir. Bazı hizmet sağlayıcılarımız (Google, Apple, RevenueCat, Expo) verileri ABD dahil başka ülkelerde işleyebilir. Bu aktarımlar Avrupa Komisyonu'nun standart sözleşme hükümleri veya AB-ABD Veri Gizliliği Çerçevesi gibi yasal güvencelere dayanır.
 
 ## Ne kadar saklıyoruz
 
@@ -58,6 +58,7 @@ Sunucularımız Avrupa Birliği'ndedir. Bazı hizmet sağlayıcılarımız (Goog
 - Şikâyetler: incelendikten sonra, kötüye kullanımı önlemek için gerektiği sürece. Hesabını silersen adın yaptığın şikâyetlerden kaldırılır.
 - Sunucu kayıtları: en fazla 90 gün.
 - Ödüllü reklam kayıtları: 90 gün.
+- Bildirim belirteçleri: telefon 120 gün kullanılmazsa, uygulama telefondan kaldırılırsa ya da hesabını silersen silinir. Gönderilen telefon bildirimlerinin kaydı: 7 gün.
 - Satın alma kayıtları: yasaların gerektirdiği süre boyunca.
 
 ## Hakların
