@@ -5,11 +5,9 @@ lang: id
 
 # Daily Duel · Ketentuan Penggunaan
 
-*Terakhir diperbarui: 23 Desember 2026*
+*Terakhir diperbarui: 24 Desember 2026*
 
-> Draf: teks ini akan ditinjau oleh pengacara sebelum peluncuran; bagian dalam kurung siku akan diisi saat itu.
-
-Ketentuan Penggunaan ini berlaku untuk penggunaanmu atas aplikasi Daily Duel yang disediakan oleh [COMPANY] ("kami"). Dengan menggunakan aplikasi, kamu menyetujui ketentuan ini. Data pribadimu diproses sesuai dengan Kebijakan Privasi.
+Ketentuan Penggunaan ini berlaku untuk penggunaanmu atas aplikasi Daily Duel yang disediakan oleh Fevzi Furkan Tatlısu ("kami"). Dengan menggunakan aplikasi, kamu menyetujui ketentuan ini. Data pribadimu diproses sesuai dengan Kebijakan Privasi.
 
 ## Siapa yang boleh menggunakan aplikasi
 
@@ -70,8 +68,8 @@ Kami dapat memperbarui ketentuan ini; perubahan penting akan kami umumkan di apl
 
 ## Hukum yang berlaku
 
-Ketentuan ini tunduk pada hukum [COUNTRY]. Hak-hak wajib yang kamu miliki sebagai konsumen di negara tempat tinggalmu, serta hakmu untuk mengajukan perkara ke pengadilan di sana, tidak terpengaruh.
+Ketentuan ini tunduk pada hukum Turki. Hak-hak wajib yang kamu miliki sebagai konsumen di negara tempat tinggalmu, serta hakmu untuk mengajukan perkara ke pengadilan di sana, tidak terpengaruh.
 
 ## Kontak
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

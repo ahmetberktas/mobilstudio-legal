@@ -5,11 +5,9 @@ lang: ko
 
 # Daily Duel · 이용약관
 
-*최종 개정일: 2026년 12월 23일*
+*최종 개정일: 2026년 12월 24일*
 
-> 초안: 이 문서는 출시 전에 변호사가 검토하며, 대괄호 부분은 그때 채워집니다.
-
-이 이용약관은 [COMPANY](이하 "회사")가 제공하는 Daily Duel 앱의 이용에 적용됩니다. 앱을 이용하면 이 약관에 동의한 것으로 봅니다. 개인정보는 개인정보 처리방침에 따라 처리됩니다.
+이 이용약관은 Fevzi Furkan Tatlısu(이하 "회사")가 제공하는 Daily Duel 앱의 이용에 적용됩니다. 앱을 이용하면 이 약관에 동의한 것으로 봅니다. 개인정보는 개인정보 처리방침에 따라 처리됩니다.
 
 ## 이용 자격
 
@@ -70,8 +68,8 @@ Daily Duel은 실력을 겨루는 게임입니다. 점수는 회사 서버에서
 
 ## 준거법
 
-이 약관은 [COUNTRY]의 법률을 따릅니다. 거주 국가에서 소비자로서 갖는 강행적 권리와 그 나라 법원에 소를 제기할 권리는 영향을 받지 않습니다.
+이 약관은 튀르키예의 법률을 따릅니다. 거주 국가에서 소비자로서 갖는 강행적 권리와 그 나라 법원에 소를 제기할 권리는 영향을 받지 않습니다.
 
 ## 문의
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

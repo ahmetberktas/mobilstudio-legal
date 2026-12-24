@@ -5,11 +5,9 @@ lang: tr
 
 # Daily Duel · Kullanım Şartları
 
-*Son güncelleme: 23 Aralık 2026*
+*Son güncelleme: 24 Aralık 2026*
 
-> Taslak: bu metinler yayından önce bir hukukçu tarafından gözden geçirilecek; köşeli parantezli yerler o zaman doldurulacak.
-
-Bu Kullanım Şartları, [COMPANY] ("biz") tarafından sunulan Daily Duel uygulamasını kullanman için geçerlidir. Uygulamayı kullanarak bu şartları kabul etmiş olursun. Kişisel verilerin Gizlilik Politikası'na göre işlenir.
+Bu Kullanım Şartları, Fevzi Furkan Tatlısu ("biz") tarafından sunulan Daily Duel uygulamasını kullanman için geçerlidir. Uygulamayı kullanarak bu şartları kabul etmiş olursun. Kişisel verilerin Gizlilik Politikası'na göre işlenir.
 
 ## Kimler kullanabilir
 
@@ -70,8 +68,8 @@ Bu şartları güncelleyebiliriz; önemli değişiklikleri uygulama içinde duyu
 
 ## Uygulanacak hukuk
 
-Bu şartlar [COUNTRY] hukukuna tabidir. Tüketici olarak yaşadığın ülkenin sana tanıdığı zorunlu haklar ve oradaki mahkemelere başvurma hakkın saklıdır.
+Bu şartlar Türkiye hukukuna tabidir. Tüketici olarak yaşadığın ülkenin sana tanıdığı zorunlu haklar ve oradaki mahkemelere başvurma hakkın saklıdır.
 
 ## İletişim
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

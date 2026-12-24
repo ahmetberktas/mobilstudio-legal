@@ -5,11 +5,9 @@ lang: tr
 
 # Daily Duel · Gizlilik Politikası
 
-*Son güncelleme: 23 Aralık 2026*
+*Son güncelleme: 24 Aralık 2026*
 
-> Taslak: bu metinler yayından önce bir hukukçu tarafından gözden geçirilecek; köşeli parantezli yerler o zaman doldurulacak.
-
-Bu politika, [COMPANY] ("biz") tarafından sunulan Daily Duel uygulamasında hangi kişisel verileri neden işlediğimizi ve bu verilerle ilgili haklarını anlatır. Veri sorumlusu: [COMPANY], [ADDRESS]. Soruların ve taleplerin için: dailyduel.destek@gmail.com.
+Bu politika, Fevzi Furkan Tatlısu ("biz") tarafından sunulan Daily Duel uygulamasında hangi kişisel verileri neden işlediğimizi ve bu verilerle ilgili haklarını anlatır. Veri sorumlusu: Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye. Soruların ve taleplerin için: dailyduel.destek@gmail.com.
 
 ## Kısaca
 
@@ -86,4 +84,4 @@ Bu politikayı güncelleyebiliriz. Önemli değişiklikleri uygulama içinde duy
 
 ## İletişim
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

@@ -5,11 +5,9 @@ lang: id
 
 # Daily Duel · Kebijakan Privasi
 
-*Terakhir diperbarui: 23 Desember 2026*
+*Terakhir diperbarui: 24 Desember 2026*
 
-> Draf: teks ini akan ditinjau oleh pengacara sebelum peluncuran; bagian dalam kurung siku akan diisi saat itu.
-
-Kebijakan ini menjelaskan data pribadi apa yang diproses oleh [COMPANY] ("kami") di aplikasi Daily Duel, alasannya, dan apa saja hakmu. Pengendali data: [COMPANY], [ADDRESS]. Pertanyaan dan permintaan: dailyduel.destek@gmail.com.
+Kebijakan ini menjelaskan data pribadi apa yang diproses oleh Fevzi Furkan Tatlısu ("kami") di aplikasi Daily Duel, alasannya, dan apa saja hakmu. Pengendali data: Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye. Pertanyaan dan permintaan: dailyduel.destek@gmail.com.
 
 ## Singkatnya
 
@@ -86,4 +84,4 @@ Kami dapat memperbarui kebijakan ini. Perubahan penting akan kami umumkan di apl
 
 ## Kontak
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

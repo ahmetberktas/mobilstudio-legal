@@ -5,11 +5,9 @@ lang: es
 
 # Daily Duel · Política de privacidad
 
-*Última actualización: 23 de diciembre de 2026*
+*Última actualización: 24 de diciembre de 2026*
 
-> Borrador: un abogado revisará estos textos antes del lanzamiento; las partes entre corchetes se completarán entonces.
-
-Esta política explica qué datos personales trata [COMPANY] ("nosotros") en la app Daily Duel, por qué lo hace y cuáles son tus derechos. Responsable del tratamiento: [COMPANY], [ADDRESS]. Preguntas y solicitudes: dailyduel.destek@gmail.com.
+Esta política explica qué datos personales trata Fevzi Furkan Tatlısu ("nosotros") en la app Daily Duel, por qué lo hace y cuáles son tus derechos. Responsable del tratamiento: Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye. Preguntas y solicitudes: dailyduel.destek@gmail.com.
 
 ## En resumen
 
@@ -86,4 +84,4 @@ Podemos actualizar esta política. Anunciamos los cambios importantes en la app;
 
 ## Contacto
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

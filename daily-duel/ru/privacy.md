@@ -5,11 +5,9 @@ lang: ru
 
 # Daily Duel · Политика конфиденциальности
 
-*Последнее обновление: 23 декабря 2026 г.*
+*Последнее обновление: 24 декабря 2026 г.*
 
-> Черновик: перед запуском эти тексты проверит юрист; места в квадратных скобках будут заполнены тогда.
-
-Эта политика объясняет, какие персональные данные [COMPANY] («мы») обрабатывает в приложении Daily Duel, зачем и какие у тебя есть права. Оператор данных: [COMPANY], [ADDRESS]. Вопросы и запросы: dailyduel.destek@gmail.com.
+Эта политика объясняет, какие персональные данные Fevzi Furkan Tatlısu («мы») обрабатывает в приложении Daily Duel, зачем и какие у тебя есть права. Оператор данных: Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye. Вопросы и запросы: dailyduel.destek@gmail.com.
 
 ## Коротко
 
@@ -86,4 +84,4 @@ Daily Duel не предназначен для детей младше 13 ле�
 
 ## Контакты
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

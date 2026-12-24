@@ -5,11 +5,9 @@ lang: hi
 
 # Daily Duel · गोपनीयता नीति
 
-*आख़िरी अपडेट: 23 दिसंबर 2026*
+*आख़िरी अपडेट: 24 दिसंबर 2026*
 
-> मसौदा: लॉन्च से पहले एक वकील इन पाठों की समीक्षा करेगा; वर्गाकार कोष्ठक वाले हिस्से तब भरे जाएँगे।
-
-यह नीति बताती है कि [COMPANY] ("हम") Daily Duel ऐप में कौन-सा निजी डेटा क्यों इस्तेमाल करता है और इस डेटा से जुड़े तुम्हारे क्या अधिकार हैं। डेटा नियंत्रक: [COMPANY], [ADDRESS]। सवालों और अनुरोधों के लिए: dailyduel.destek@gmail.com।
+यह नीति बताती है कि Fevzi Furkan Tatlısu ("हम") Daily Duel ऐप में कौन-सा निजी डेटा क्यों इस्तेमाल करता है और इस डेटा से जुड़े तुम्हारे क्या अधिकार हैं। डेटा नियंत्रक: Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye। सवालों और अनुरोधों के लिए: dailyduel.destek@gmail.com।
 
 ## संक्षेप में
 
@@ -86,4 +84,4 @@ Daily Duel 13 साल से कम उम्र के बच्चों क
 
 ## संपर्क
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

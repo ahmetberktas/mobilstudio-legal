@@ -5,11 +5,9 @@ lang: ko
 
 # Daily Duel · 개인정보 처리방침
 
-*최종 개정일: 2026년 12월 23일*
+*최종 개정일: 2026년 12월 24일*
 
-> 초안: 이 문서는 출시 전에 변호사가 검토하며, 대괄호 부분은 그때 채워집니다.
-
-이 개인정보 처리방침은 [COMPANY](이하 "회사")가 Daily Duel 앱에서 어떤 개인정보를 왜 처리하는지, 그리고 이용자에게 어떤 권리가 있는지 설명합니다. 개인정보 처리자: [COMPANY], [ADDRESS]. 문의 및 요청: dailyduel.destek@gmail.com
+이 개인정보 처리방침은 Fevzi Furkan Tatlısu(이하 "회사")가 Daily Duel 앱에서 어떤 개인정보를 왜 처리하는지, 그리고 이용자에게 어떤 권리가 있는지 설명합니다. 개인정보 처리자: Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye. 문의 및 요청: dailyduel.destek@gmail.com
 
 ## 요약
 
@@ -86,4 +84,4 @@ Daily Duel은 13세 미만 아동을 대상으로 하지 않으며, 회사는 �
 
 ## 문의
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

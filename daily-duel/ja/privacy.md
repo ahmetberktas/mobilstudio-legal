@@ -5,11 +5,9 @@ lang: ja
 
 # Daily Duel · プライバシーポリシー
 
-*最終更新日：2026年12月23日*
+*最終更新日：2026年12月24日*
 
-> 下書き：これらの文章はリリース前に弁護士が確認し、角かっこの部分はその際に記入されます。
-
-このプライバシーポリシーは、[COMPANY]（以下「当社」）がDaily Duelアプリでどのような個人データをなぜ取り扱うのか、またお客様にどのような権利があるのかを説明するものです。管理者：[COMPANY]、[ADDRESS]。ご質問・ご請求：dailyduel.destek@gmail.com
+このプライバシーポリシーは、Fevzi Furkan Tatlısu（以下「当社」）がDaily Duelアプリでどのような個人データをなぜ取り扱うのか、またお客様にどのような権利があるのかを説明するものです。管理者：Fevzi Furkan Tatlısu、Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye。ご質問・ご請求：dailyduel.destek@gmail.com
 
 ## 概要
 
@@ -86,4 +84,4 @@ Daily Duelは13歳未満のお子様を対象としておらず、その年齢�
 
 ## お問い合わせ
 
-[COMPANY]、[ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu、Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

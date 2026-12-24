@@ -5,11 +5,9 @@ lang: pt-BR
 
 # Daily Duel · Termos de Uso
 
-*Última atualização: 23 de dezembro de 2026*
+*Última atualização: 24 de dezembro de 2026*
 
-> Rascunho: estes textos serão revisados por um advogado antes do lançamento; as partes entre colchetes serão preenchidas então.
-
-Estes Termos de Uso se aplicam ao uso do app Daily Duel oferecido por [COMPANY] ("nós"). Ao usar o app, você aceita estes termos. Seus dados pessoais são tratados conforme a Política de Privacidade.
+Estes Termos de Uso se aplicam ao uso do app Daily Duel oferecido por Fevzi Furkan Tatlısu ("nós"). Ao usar o app, você aceita estes termos. Seus dados pessoais são tratados conforme a Política de Privacidade.
 
 ## Quem pode usar o app
 
@@ -70,8 +68,8 @@ Podemos atualizar estes termos; avisamos sobre mudanças importantes no app. Se 
 
 ## Lei aplicável
 
-Estes termos são regidos pela lei de [COUNTRY]. Os direitos obrigatórios que você tem como consumidor no seu país de residência, e o seu direito de recorrer aos tribunais de lá, não são afetados.
+Estes termos são regidos pela lei de Turquia. Os direitos obrigatórios que você tem como consumidor no seu país de residência, e o seu direito de recorrer aos tribunais de lá, não são afetados.
 
 ## Contato
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com

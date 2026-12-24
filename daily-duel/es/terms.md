@@ -5,11 +5,9 @@ lang: es
 
 # Daily Duel · Condiciones de uso
 
-*Última actualización: 23 de diciembre de 2026*
+*Última actualización: 24 de diciembre de 2026*
 
-> Borrador: un abogado revisará estos textos antes del lanzamiento; las partes entre corchetes se completarán entonces.
-
-Estas Condiciones de uso se aplican al uso de la app Daily Duel que ofrece [COMPANY] ("nosotros"). Al usar la app, aceptas estas condiciones. Tus datos personales se tratan según la Política de privacidad.
+Estas Condiciones de uso se aplican al uso de la app Daily Duel que ofrece Fevzi Furkan Tatlısu ("nosotros"). Al usar la app, aceptas estas condiciones. Tus datos personales se tratan según la Política de privacidad.
 
 ## Quién puede usar la app
 
@@ -70,8 +68,8 @@ Podemos actualizar estas condiciones; anunciamos los cambios importantes en la a
 
 ## Ley aplicable
 
-Estas condiciones se rigen por la ley de [COUNTRY]. Los derechos obligatorios que tengas como consumidor en tu país de residencia, y tu derecho a acudir a sus tribunales, no se ven afectados.
+Estas condiciones se rigen por la ley de Turquía. Los derechos obligatorios que tengas como consumidor en tu país de residencia, y tu derecho a acudir a sus tribunales, no se ven afectados.
 
 ## Contacto
 
-[COMPANY], [ADDRESS] · dailyduel.destek@gmail.com
+Fevzi Furkan Tatlısu, Köşk Mah. İncirli Sk. Mühendisler Sitesi B Blok No: 4-25, 38140 Melikgazi/Kayseri, Türkiye · dailyduel.destek@gmail.com
